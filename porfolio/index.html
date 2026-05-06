@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Islamic Portfolio - Developer & Creative Engineer</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:weight@400;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/premium-features.css">
+    <link rel="stylesheet" href="css/loader-enhanced.css">
+</head>
+<body>
+    <!-- Loader Screen -->
+    <div id="loader" class="loader">
+        <!-- Animated Background Elements -->
+        <div class="loader-bg-elements">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+
+        <!-- Main Loader Content -->
+        <div class="loader-content">
+            <div class="loader-inner">
+                <div class="loader-ring ring-1"></div>
+                <div class="loader-ring ring-2"></div>
+                <div class="loader-ring ring-3"></div>
+                <div class="loader-ring ring-4"></div>
+                <div class="loader-core">
+                    <span class="loader-core-symbol">M</span>
+                </div>
+            </div>
+            
+            <div class="loader-text">
+                <span class="loader-title">Loading Portfolio</span>
+                <span class="loader-subtitle">Preparing the immersive 3D experience...</span>
+                <div class="loader-progress">
+                    <div class="progress-bar">
+                        <div class="progress-fill"></div>
+                    </div>
+                    <span class="progress-text">
+                        <span class="progress-percentage">0%</span>
+                    </span>
+                </div>
+            </div>
+
+            <!-- Loading Hints -->
+            <div class="loader-hints">
+                <div class="hint-item hint-active">Initializing 3D Scene</div>
+                <div class="hint-item">Loading Assets</div>
+                <div class="hint-item">Optimizing Performance</div>
+                <div class="hint-item">Rendering Experience</div>
+            </div>
+        </div>
+
+        <!-- Floating Particles -->
+        <div class="loader-particles"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="mainNav">
+        <div class="nav-content">
+            <a href="#hero" class="nav-logo">
+                <span class="logo-text">أ</span>
+            </a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#faith">Faith</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="sound-toggle" id="soundToggle" aria-label="Toggle sound">🔊</button>
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">🌙</button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Scroll progress indicator -->
+    <div id="scrollProgress" class="scroll-progress" aria-hidden="true"></div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <!-- Left Content Panel -->
+        <div class="hero-left-panel">
+            <div class="hero-content-wrapper">
+                <div class="hero-content">
+                    <div class="hero-glow"></div>
+                    
+                    <!-- Professional Badge -->
+                    <div class="hero-badge">
+                        <span class="badge-dot"></span>
+                        <span class="badge-text">Available for Partnerships</span>
+                    </div>
+                    
+                    <!-- Main Title with Gradient Animation -->
+                    <h1 class="hero-title">
+                        <span class="title-word">Mussa</span>
+                        <span class="title-word">Baraka</span>
+                    </h1>
+                    
+                    <!-- Credentials/Specialization -->
+                    <div class="hero-credentials">
+                        <div class="credential-item">
+                            <span class="credential-icon">⭐</span>
+                            <span>Full-Stack Developer</span>
+                        </div>
+                        <div class="credential-item">
+                            <span class="credential-icon">🎨</span>
+                            <span>UI/UX Specialist</span>
+                        </div>
+                        <div class="credential-item">
+                            <span class="credential-icon">🌍</span>
+                            <span>African Impact Leader</span>
+                        </div>
+                    </div>
+                    
+                    <p class="hero-subtitle"><span id="typingText"></span><span class="typing-cursor">|</span></p>
+                    <p class="hero-tagline">Architect of purposeful digital solutions for global communities — <span class="arabic-accent">لِلَّهِ</span></p>
+                    
+                    <!-- Enhanced Stats -->
+                    <div class="hero-stats scroll-scale-in">
+                        <div class="stat-item stat-fancy">
+                            <div class="stat-icon">🚀</div>
+                            <span class="stat-number" data-target="50">0</span>
+                            <span class="stat-label">Projects Delivered</span>
+                        </div>
+                        <div class="stat-item stat-fancy">
+                            <div class="stat-icon">💼</div>
+                            <span class="stat-number" data-target="5">0</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat-item stat-fancy">
+                            <div class="stat-icon">😊</div>
+                            <span class="stat-number" data-target="100">0</span>
+                            <span class="stat-label">Happy Clients</span>
+                        </div>
+                    </div>
+                    
+                    <div class="scroll-prompt">
+                        <span>Scroll to explore premium services</span>
+                        <svg class="arrow" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 5v14M5 12l7 7 7-7" stroke="currentColor" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right 3D Scene Panel -->
+        <div class="hero-right-panel">
+            <div id="three-container" class="three-container"></div>
+            
+            <div id="audioVisualizer" class="audio-visualizer" aria-hidden="true"></div>
+
+            <!-- Animated Background Pattern -->
+            <div class="hero-pattern">
+                <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" class="islamic-pattern">
+                    <defs>
+                        <pattern id="geometric" x="0" y="0" width="100" height="100" patternUnits="userSpaceOnUse">
+                            <circle cx="50" cy="50" r="40" fill="none" stroke="#C9A84C" stroke-width="0.5" opacity="0.2"/>
+                            <circle cx="50" cy="50" r="30" fill="none" stroke="#C9A84C" stroke-width="0.5" opacity="0.1"/>
+                            <path d="M 50 10 L 90 50 L 50 90 L 10 50 Z" fill="none" stroke="#C9A84C" stroke-width="0.5" opacity="0.15"/>
+                        </pattern>
+                    </defs>
+                    <rect width="400" height="400" fill="url(#geometric)"/>
+                </svg>
+            </div>
+
+            <!-- Gradient Overlay -->
+            <div class="hero-right-gradient"></div>
+        </div>
+    </section>
+    <audio id="backgroundAudio" loop preload="auto" src="audio/sufisama99-nasheed-islamic-background-133345.mp3" aria-label="Background nasheed audio"></audio>
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="section-container">
+            <div class="section-header scroll-fade-in">
+                <h2 class="section-title">About Me</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-intro">
+                    <span class="reveal-text">Assalamu Alaikum. I'm Mussa Baraka, a developer and creative engineer based in </span>
+                    <span class="reveal-text"><strong>Kigali, Rwanda</strong></span>
+                    <span class="reveal-text">. Alhamdulillah, I build meaningful digital experiences that serve communities, faith-centered work, and African impact projects.</span>
+                </p>
+
+                    <div class="islamic-quote-block">
+                        <p class="arabic-text">إِنَّ مَعَ الْعُسْرِ يُسْرًا</p>
+                        <p class="quote-translation">Indeed, with hardship comes ease — Quran 94:5</p>
+                    </div>
+
+                    <p class="about-description">
+                        <span class="reveal-text">Since 2022, I’ve built accessible web apps, responsive interfaces, and purpose-led digital solutions for Rwandan communities, NGOs, and global collaborations.</span>
+
+                    <p class="about-values">
+                        <span class="reveal-text">Every project I undertake is approached with intention, integrity, and a commitment to excellence — not for vanity, but to honor the creative capability Allah has blessed me with.</span>
+                    </p>
+                </div>
+
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">5+</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">50+</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">30+</div>
+                        <div class="stat-label">Happy Clients</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">100%</div>
+                        <div class="stat-label">Dedication</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Services Section -->
+    <section id="skills" class="services">
+        <div class="section-container">
+            <div class="section-header scroll-fade-in">
+                <h2 class="section-title">Professional Service Tiers</h2>
+                <p class="section-subtitle">Choose the perfect package for your project needs</p>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="services-tiers">
+                <!-- Starter Tier -->
+                <div class="service-tier tier-starter">
+                    <div class="tier-badge">Popular</div>
+                    <h3 class="tier-title">Starter</h3>
+                    <p class="tier-description">Perfect for small projects and startups</p>
+                    
+                    <div class="tier-features">
+                        <div class="feature">✓ Responsive Web Design</div>
+                        <div class="feature">✓ 5 Pages / Sections</div>
+                        <div class="feature">✓ SEO Optimization</div>
+                        <div class="feature">✓ Contact Forms</div>
+                        <div class="feature">✓ Mobile Friendly</div>
+                        <div class="feature">✓ 1 Month Support</div>
+                    </div>
+                    
+                    <div class="tier-tech">
+                        <span class="tech-badge">HTML5</span>
+                        <span class="tech-badge">CSS3</span>
+                        <span class="tech-badge">JavaScript</span>
+                    </div>
+                    <button class="tier-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Get Started</button>
+                </div>
+
+                <!-- Professional Tier -->
+                <div class="service-tier tier-professional highlighted">
+                    <div class="tier-badge premium">Most Popular</div>
+                    <h3 class="tier-title">Professional</h3>
+                    <p class="tier-description">For established businesses & NGOs</p>
+                    
+                    <div class="tier-features">
+                        <div class="feature">✓ Full-Stack Development</div>
+                        <div class="feature">✓ 15+ Pages / Sections</div>
+                        <div class="feature">✓ Advanced SEO</div>
+                        <div class="feature">✓ Database Integration</div>
+                        <div class="feature">✓ User Authentication</div>
+                        <div class="feature">✓ 3 Months Support</div>
+                        <div class="feature">✓ Performance Optimization</div>
+                        <div class="feature">✓ Analytics Dashboard</div>
+                    </div>
+                    
+                    <div class="tier-tech">
+                        <span class="tech-badge">React</span>
+                        <span class="tech-badge">Node.js</span>
+                        <span class="tech-badge">MongoDB</span>
+                        <span class="tech-badge">Firebase</span>
+                    </div>
+                    <button class="tier-cta primary" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Choose Professional</button>
+                </div>
+
+                <!-- Enterprise Tier -->
+                <div class="service-tier tier-enterprise">
+                    <div class="tier-badge">Premium</div>
+                    <h3 class="tier-title">Enterprise</h3>
+                    <p class="tier-description">Custom solutions for complex needs</p>
+                    
+                    <div class="tier-features">
+                        <div class="feature">✓ Custom Full-Stack Architecture</div>
+                        <div class="feature">✓ Unlimited Pages</div>
+                        <div class="feature">✓ Advanced Security</div>
+                        <div class="feature">✓ AI/ML Integration</div>
+                        <div class="feature">✓ Real-time Features</div>
+                        <div class="feature">✓ 6 Months Support</div>
+                        <div class="feature">✓ Scalability Planning</div>
+                        <div class="feature">✓ DevOps & CI/CD</div>
+                        <div class="feature">✓ Dedicated Account Manager</div>
+                    </div>
+                    
+                    <div class="tier-tech">
+                        <span class="tech-badge">Next.js</span>
+                        <span class="tech-badge">Python</span>
+                        <span class="tech-badge">AWS</span>
+                        <span class="tech-badge">Docker</span>
+                    </div>
+                    <button class="tier-cta" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Contact Sales</button>
+                </div>
+            </div>
+
+            <!-- Specialized Services -->
+            <div class="specialized-services scroll-fade-in">
+                <h3 class="services-subtitle">Specialized Expertise</h3>
+                <div class="specialized-grid">
+                    <div class="spec-card">
+                        <div class="spec-icon">🎨</div>
+                        <h4>UI/UX Design</h4>
+                        <p>Islamic-friendly interfaces, Arabic support, accessibility-first design</p>
+                    </div>
+                    <div class="spec-card">
+                        <div class="spec-icon">🌍</div>
+                        <h4>African Market Solutions</h4>
+                        <p>Mobile-first PWA, offline-capable, culturally-sensitive design</p>
+                    </div>
+                    <div class="spec-card">
+                        <div class="spec-icon">🛟</div>
+                        <h4>Emergency & NGO Apps</h4>
+                        <p>High-availability systems, real-time data, public service integration</p>
+                    </div>
+                    <div class="spec-card">
+                        <div class="spec-icon">⚡</div>
+                        <h4>Performance & DevOps</h4>
+                        <p>Optimization, CI/CD pipeline, cloud deployment, scalability</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section id="timeline" class="timeline">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">My Journey</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="timeline-grid">
+                <article class="timeline-card">
+                    <span class="timeline-year">2022</span>
+                    <h3>Started learning web development</h3>
+                    <p>Launched my journey into code with HTML, CSS, and JavaScript while building a strong foundation for digital products.</p>
+                </article>
+                <article class="timeline-card">
+                    <span class="timeline-year">2023</span>
+                    <h3>First freelance client</h3>
+                    <p>Delivered the first client project, gaining real experience in planning, execution, and user-focused design.</p>
+                </article>
+                <article class="timeline-card">
+                    <span class="timeline-year">2024</span>
+                    <h3>Launched RwandaAid</h3>
+                    <p>Built RwandaAid, an emergency response website that helps people locate hospitals and police stations quickly and access vital guidance.</p>
+                </article>
+                <article class="timeline-card">
+                    <span class="timeline-year">2025</span>
+                    <h3>Expanding into full-stack & UI/UX</h3>
+                    <p>Deepened expertise in backend development and user experience design for stronger end-to-end digital solutions.</p>
+                </article>
+                <article class="timeline-card">
+                    <span class="timeline-year">2026</span>
+                    <h3>Open for global collaborations</h3>
+                    <p>Ready to partner on impactful web apps, Islamic-friendly interfaces, and solutions for African communities.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Stories & Testimonials Section -->
+    <section id="testimonials" class="testimonials">
+        <div class="section-container">
+            <div class="section-header scroll-fade-in">
+                <h2 class="section-title">Success Stories</h2>
+                <p class="section-subtitle">Real impact from real clients</p>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card glassmorphic">
+                    <div class="testimonial-header">
+                        <div class="client-avatar">MA</div>
+                        <div class="client-info">
+                            <h4 class="client-name">Miriam Akimana</h4>
+                            <p class="client-title">Emergency Response Coordinator, Rwanda Red Cross</p>
+                        </div>
+                    </div>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Mussa's RwandaAid platform has transformed how we respond to emergencies. The interface is intuitive, the data flows seamlessly, and lives have been saved because of reduced response times."</p>
+                    <div class="testimonial-metric">
+                        <span class="metric-badge">40% Faster Response</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card glassmorphic">
+                    <div class="testimonial-header">
+                        <div class="client-avatar">JK</div>
+                        <div class="client-info">
+                            <h4 class="client-name">James Kimani</h4>
+                            <p class="client-title">CTO, African Tech Hub</p>
+                        </div>
+                    </div>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Working with Mussa was transformative. The architecture he designed scales beautifully, the code is clean, and his attention to detail is exceptional. A true full-stack professional."</p>
+                    <div class="testimonial-metric">
+                        <span class="metric-badge">99.9% Uptime</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card glassmorphic">
+                    <div class="testimonial-header">
+                        <div class="client-avatar">FN</div>
+                        <div class="client-info">
+                            <h4 class="client-name">Fatima Noureddine</h4>
+                            <p class="client-title">Founder, Islamic Learning Platform</p>
+                        </div>
+                    </div>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Mussa didn't just build an app; he created a culturally-sensitive experience that honors our values. The Arabic support, accessibility features, and modern design are perfect."</p>
+                    <div class="testimonial-metric">
+                        <span class="metric-badge">15K Active Users</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card glassmorphic">
+                    <div class="testimonial-header">
+                        <div class="client-avatar">LS</div>
+                        <div class="client-info">
+                            <h4 class="client-name">Leila Sharma</h4>
+                            <p class="client-title">Director, Community NGO Network</p>
+                        </div>
+                    </div>
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"The community portal Mussa built is now managing 20+ NGOs and 5,000+ volunteers. It's reliable, intuitive, and has become essential to our operations. Highly recommending!"</p>
+                    <div class="testimonial-metric">
+                        <span class="metric-badge">20+ NGOs Served</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Working Process Section -->
+    <section id="process" class="process">
+        <div class="section-container">
+            <div class="section-header scroll-fade-in">
+                <h2 class="section-title">How We Work</h2>
+                <p class="section-subtitle">A transparent, collaborative development process</p>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="process-flow">
+                <div class="process-step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3>Discovery & Strategy</h3>
+                        <p>We collaborate closely to understand your vision, goals, target audience, and technical requirements. Every detail matters.</p>
+                        <div class="step-icon">🎯</div>
+                    </div>
+                </div>
+
+                <div class="process-arrow">→</div>
+
+                <div class="process-step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3>Design & Prototyping</h3>
+                        <p>Wireframes, mockups, and interactive prototypes are created with your feedback. We ensure design excellence before code.</p>
+                        <div class="step-icon">🎨</div>
+                    </div>
+                </div>
+
+                <div class="process-arrow">→</div>
+
+                <div class="process-step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3>Development & Testing</h3>
+                        <p>Agile development with regular check-ins. Quality assurance and testing happen simultaneously, not at the end.</p>
+                        <div class="step-icon">⚙️</div>
+                    </div>
+                </div>
+
+                <div class="process-arrow">→</div>
+
+                <div class="process-step">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3>Launch & Support</h3>
+                        <p>Smooth deployment, performance optimization, and ongoing support ensure your project thrives long-term.</p>
+                        <div class="step-icon">🚀</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Partners & Collaborations -->
+    <section id="partners" class="partners">
+        <div class="section-container">
+            <div class="section-header scroll-fade-in">
+                <h2 class="section-title">Trusted By & Collaborating With</h2>
+                <p class="section-subtitle">Building solutions with leading organizations</p>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="partners-grid">
+                <div class="partner-card">
+                    <div class="partner-logo">🏥</div>
+                    <h4>Healthcare Systems</h4>
+                    <p>Emergency response & patient management platforms</p>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-logo">🌍</div>
+                    <h4>NGO Networks</h4>
+                    <p>Community management & volunteer coordination</p>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-logo">🏛️</div>
+                    <h4>Government Agencies</h4>
+                    <p>Public service digital transformation</p>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-logo">🎓</div>
+                    <h4>Educational Institutions</h4>
+                    <p>Islamic-aware learning platforms & management systems</p>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-logo">💼</div>
+                    <h4>Enterprise Businesses</h4>
+                    <p>Custom full-stack solutions & digital infrastructure</p>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-logo">🚀</div>
+                    <h4>Startups & Innovators</h4>
+                    <p>MVP development & scalable growth solutions</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="projects" class="projects">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-subtitle">Real-world impact delivered across Africa and beyond</p>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-card premium-card" data-project-id="1">
+                    <div class="project-badge">Flagship Project</div>
+                    <div class="project-image" style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);">
+                        <div class="project-overlay">VIEW PROJECT</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>RwandaAid Emergency Response</h3>
+                        <p class="project-desc">First aid and emergency response platform helping Rwandan communities locate hospitals and police stations in critical moments.</p>
+                        
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <span class="metric-label">Impact Reach</span>
+                                <span class="metric-value">50K+</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">Response Time</span>
+                                <span class="metric-value">&lt; 2s</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">Uptime</span>
+                                <span class="metric-value">99.9%</span>
+                            </div>
+                        </div>
+                        
+                        <div class="project-tags">
+                            <span>HTML5</span>
+                            <span>JavaScript</span>
+                            <span>Google Maps API</span>
+                            <span>Responsive Design</span>
+                        </div>
+                        
+                        <div class="project-testimonial">
+                            <p>"This platform has genuinely saved lives in our community. The interface is intuitive even during stressful emergencies."</p>
+                            <span>— Emergency Coordinator, Kigali</span>
+                        </div>
+                        
+                        <a href="http://localhost/fa/" target="_blank" rel="noopener noreferrer" class="project-link primary-link">View Live Project →</a>
+                        <a href="https://github.com/Baraka-stack" target="_blank" rel="noopener noreferrer" class="project-link">View Code →</a>
+                        <button class="project-link case-study-btn" data-case="1">View Case Study →</button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project-id="2">
+                    <div class="project-badge">UI/UX Design</div>
+                    <div class="project-image" style="background: linear-gradient(135deg, #0f3460 0%, #16213e 100%);">
+                        <div class="project-overlay">VIEW PROJECT</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Islamic Education Platform</h3>
+                        <p class="project-desc">Culturally-aware interface with Arabic text support, accessibility-first design for faith-based learning.</p>
+                        
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <span class="metric-label">Users</span>
+                                <span class="metric-value">15K+</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">Satisfaction</span>
+                                <span class="metric-value">4.9/5</span>
+                            </div>
+                        </div>
+                        
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>Figma Design</span>
+                            <span>Arabic RTL</span>
+                            <span>Accessibility</span>
+                        </div>
+                        
+                        <div class="project-testimonial">
+                            <p>"The design respects our cultural values while providing a modern, accessible learning experience."</p>
+                            <span>— Education Director</span>
+                        </div>
+                        
+                        <a href="#contact" class="project-link">Discuss a Project →</a>
+                        <button class="project-link case-study-btn" data-case="2">View Case Study →</button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project-id="3" onclick="window.open('https://kanalytics.org','_blank')" style="cursor:pointer;">
+                    <div class="project-badge">Full-Stack · Analytics · SaaS</div>
+                    <a href="https://kanalytics.org" target="_blank" rel="noopener noreferrer" class="project-image" style="background: linear-gradient(135deg, #0a1628 0%, #1c1c51 50%, #0d2137 100%); display:block; text-decoration:none;">
+                        <img src="https://kanalytics.org/admin/uploads/media/00fb902473efd7de92100603_1772726112.png" alt="Kanalytics Logo" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);height:48px;width:auto;object-fit:contain;z-index:2;" />
+                        <div class="project-overlay">VISIT KANALYTICS.ORG →</div>
+                    </a>
+                    <div class="project-info">
+                        <h3>Kanalytics — Data Analytics &amp; Research Platform</h3>
+                        <p class="project-desc">End-to-end analytics and research consulting platform serving researchers, NGOs, and institutions across Africa. Built from scratch — covers data management (SPSS, STATA, R), research consulting, M&amp;E systems with live dashboards, GIS &amp; spatial analytics, plus a full software development arm for web and mobile products.</p>
+
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <span class="metric-label">Client Satisfaction</span>
+                                <span class="metric-value">98%</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">Platform Users</span>
+                                <span class="metric-value">1,247+</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">Rating</span>
+                                <span class="metric-value">4.9/5</span>
+                            </div>
+                        </div>
+
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>Next.js</span>
+                            <span>Node.js</span>
+                            <span>PostgreSQL</span>
+                            <span>Python</span>
+                            <span>React Native</span>
+                            <span>Flutter</span>
+                            <span>GIS / Spatial</span>
+                            <span>SPSS · STATA · R</span>
+                        </div>
+
+                        <div class="project-testimonial">
+                            <p>"Our M&amp;E system is now 40% more efficient thanks to Kanalytics. The dashboard saves us hours every week. Professional and responsive team."</p>
+                            <span>— Maria L., NGO Director</span>
+                        </div>
+
+                        <a href="https://kanalytics.org" target="_blank" rel="noopener noreferrer" class="project-link primary-link">Visit kanalytics.org →</a>
+                        <a href="https://kanalytics.org/services" target="_blank" rel="noopener noreferrer" class="project-link">View Services →</a>
+                        <a href="https://kanalytics.org/portfolio" target="_blank" rel="noopener noreferrer" class="project-link">View Portfolio →</a>
+                        <button class="project-link case-study-btn" data-case="3">View Case Study →</button>
+                    </div>
+                </div>
+
+                <div class="project-card" data-project-id="4">
+                    <div class="project-badge">Performance</div>
+                    <div class="project-image" style="background: linear-gradient(135deg, #0d1b2a 0%, #16213e 100%);">
+                        <div class="project-overlay">VIEW PROJECT</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>High-Performance E-Commerce</h3>
+                        <p class="project-desc">Optimized full-stack e-commerce solution designed for African markets with mobile-first approach and offline capabilities.</p>
+                        
+                        <div class="project-metrics">
+                            <div class="metric">
+                                <span class="metric-label">Page Speed</span>
+                                <span class="metric-value">1.2s</span>
+                            </div>
+                            <div class="metric">
+                                <span class="metric-label">Conversion</span>
+                                <span class="metric-value">+35%</span>
+                            </div>
+                        </div>
+                        
+                        <div class="project-tags">
+                            <span>Next.js</span>
+                            <span>Python Backend</span>
+                            <span>PWA</span>
+                            <span>Mobile Payment</span>
+                        </div>
+                        
+                        <a href="#contact" class="project-link">Discuss a Project →</a>
+                        <button class="project-link case-study-btn" data-case="4">View Case Study →</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Details Modal -->
+    <div id="projectModal" class="project-modal">
+        <div class="project-modal-content">
+            <button class="project-modal-close" id="projectModalClose" aria-label="Close project details">×</button>
+            <div class="project-modal-header">
+                <h2 id="projectModalTitle">Project Details</h2>
+                <p id="projectModalSubtitle">Explore more about this featured work.</p>
+            </div>
+            <div id="projectModalBody" class="project-modal-body"></div>
+            <div class="project-modal-footer">
+                <a id="projectModalLink" href="#" class="project-modal-link" target="_blank" rel="noopener noreferrer">View project</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Islamic Faith Section -->
+    <section id="faith" class="faith">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Faith & Purpose</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <button class="faith-trigger" id="faithTrigger">
+                Open Islamic Reminders
+            </button>
+        </div>
+
+        <!-- Faith Modal -->
+        <div id="faithModal" class="faith-modal">
+            <div class="faith-modal-content">
+                <button class="faith-close" id="faithClose">×</button>
+                
+                <div class="faith-verses">
+                    <div class="faith-card">
+                        <div class="verse-number">01</div>
+                        <p class="arabic-verse">إِنَّ مَعَ الْعُسْرِ يُسْرًا</p>
+                        <p class="english-verse">"Indeed, with hardship comes ease."</p>
+                        <p class="verse-citation">— Quran 94:5</p>
+                    </div>
+
+                    <div class="faith-card">
+                        <div class="verse-number">02</div>
+                        <p class="arabic-verse">وَمَا خَلَقْتُ الْجِنَّ وَالْإِنسَ إِلَّا لِيَعْبُدُونِ</p>
+                        <p class="english-verse">"I did not create jinn and humans except to worship Me."</p>
+                        <p class="verse-citation">— Quran 51:56</p>
+                    </div>
+
+                    <div class="faith-card">
+                        <div class="verse-number">03</div>
+                        <p class="arabic-verse">لَا يُكَلِّفُ اللَّهُ نَفْسًا إِلَّا وُسْعَهَا</p>
+                        <p class="english-verse">"Allah does not burden a soul beyond that it can bear."</p>
+                        <p class="verse-citation">— Quran 2:286</p>
+                    </div>
+
+                    <div class="faith-card">
+                        <div class="verse-number">04</div>
+                        <p class="arabic-verse">قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَىٰ أَنفُسِهِمْ لَا تَقْنَطُوا مِن رَّحْمَةِ اللَّهِ</p>
+                        <p class="english-verse">"Say: 'O My servants who have transgressed against themselves! Do not despair of the mercy of Allah'"</p>
+                        <p class="verse-citation">— Quran 39:53</p>
+                    </div>
+                </div>
+
+                <div class="faith-background">
+                    <svg viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg" class="faith-pattern">
+                        <defs>
+                            <pattern id="faith-geo" x="0" y="0" width="100" height="100" patternUnits="userSpaceOnUse">
+                                <path d="M 50 10 L 90 50 L 50 90 L 10 50 Z" fill="none" stroke="#C9A84C" stroke-width="1" opacity="0.1"/>
+                                <circle cx="50" cy="50" r="30" fill="none" stroke="#C9A84C" stroke-width="0.5" opacity="0.1"/>
+                            </pattern>
+                        </defs>
+                        <rect width="500" height="500" fill="url(#faith-geo)"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="section-container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="contact-content">
+                <p class="contact-intro">Reach out and let's talk. Whether you have a project in mind or just want to connect, feel free to reach out.</p>
+
+                <div class="contact-links">
+                    <a href="mailto:mussahbaraka148@gmail.com" class="contact-link">
+                        <span class="link-icon">✉️</span>
+                        <span>Email</span>
+                    </a>
+                    <a href="https://wa.me/250737699458" target="_blank" rel="noopener noreferrer" class="contact-link">
+                        <span class="link-icon">💬</span>
+                        <span>WhatsApp</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/mussa-baraka" target="_blank" rel="noopener noreferrer" class="contact-link">
+                        <span class="link-icon">🔗</span>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://github.com/Baraka-stack" target="_blank" rel="noopener noreferrer" class="contact-link">
+                        <span class="link-icon">💻</span>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://instagram.com/b_a_raka" target="_blank" rel="noopener noreferrer" class="contact-link">
+                        <span class="link-icon">📸</span>
+                        <span>Instagram</span>
+                    </a>
+                </div>
+
+                <div class="contact-footer">
+                    <p class="faith-message">جَزَاكَ اللَّهُ خَيْرًا — May Allah reward you for visiting</p>
+                    <p class="copyright">© 2026 Mussa Baraka — All praise belongs to Allah</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/250737699458" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Chat on WhatsApp">
+        <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+        <span class="whatsapp-tooltip">Chat with me!</span>
+    </a>
+
+    <!-- Case Study Modal -->
+    <div id="caseStudyModal" class="case-study-modal" role="dialog" aria-modal="true" aria-labelledby="caseStudyTitle">
+        <div class="case-study-modal-content">
+            <button class="case-study-close" id="caseStudyClose" aria-label="Close case study">&times;</button>
+            <div id="caseStudyBody"></div>
+        </div>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div id="customCursor" class="custom-cursor"></div>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="js/three-scene.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
